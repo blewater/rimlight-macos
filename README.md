@@ -82,14 +82,8 @@ while they run, because one test simulates its own.
 
 ## Licence
 
-| What | Who decides | Terms |
-| --- | --- | --- |
-| The code in this repository | blewater | [PolyForm Noncommercial 1.0.0](LICENSE.md): use, change and share it for any noncommercial purpose |
-| The game it downloads | Matthew Berman and his team | No licence was published, so all rights stay with them |
-| The music in the game | Its composers | CC0 1.0 and CC BY 4.0, credited in the game under Settings, Credits |
+The code in this repository is under the [MIT License](LICENSE). Do what you like
+with it, and keep the notice that credits Matthew Berman and his team.
 
-Commercial use is up to Matthew Berman and his team alone. [NOTICE.md](NOTICE.md)
-gives them, and anybody they choose, the right to use this code commercially.
-
-The licence here cannot cover the game itself. An app you build contains the
-game, so ask them before you pass that app on, and keep the credits in it.
+The game it downloads is theirs and is not covered by that licence. Its music is
+CC0 1.0 and CC BY 4.0, credited in the game under Settings, Credits.
