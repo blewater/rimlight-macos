@@ -1,0 +1,28 @@
+{
+  "name": "rimlight",
+  "productName": "RIMLIGHT",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3-on-3 streetball after dark, as a macOS app.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch.ts",
+    "build": "node scripts/build.ts",
+    "start": "npm run build && electron build/app",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test 'test/*.test.ts'",
+    "test:e2e": "npm run build && node --test --test-concurrency=3 'test/e2e/*.e2e.ts'",
+    "dist": "npm run build && node scripts/package.ts"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@types/node": "24.19.5",
+    "electron": "45.8.2",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2"
+  }
+}

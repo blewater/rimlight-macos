@@ -1,0 +1,11 @@
+node_modules/
+build/
+release/
+test-results/
+.DS_Store
+
+# The original game belongs to its authors, so it is downloaded and never stored.
+vendor/*
+!vendor/rimlight/
+vendor/rimlight/*
+!vendor/rimlight/SHA256SUMS
